@@ -12,9 +12,14 @@ readme = "README.md"
 packages = [{ include = "fmodel", from = "src" }]
 classifiers = [
   "Programming Language :: Python :: 3",
-  "License :: OSI Approved :: MIT License",
-  "Typing :: Typed"
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "License :: OSI Approved :: Apache Software License",
+  "Typing :: Typed",
 ]
+include = ["src/fmodel/py.typed", "LICENSE", "NOTICE", "AUTHORS"]
 
 [tool.setuptools.package-data]
 "fmodel" = ["py.typed"]
