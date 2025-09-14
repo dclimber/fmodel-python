@@ -19,4 +19,4 @@ format:
 
 lint-test:
 	poetry run mypy tests
-	poetry run ruff check tests --ignore=S101,D103,D100,D102,D101,D107
+	poetry run ruff check tests
