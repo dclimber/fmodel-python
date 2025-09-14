@@ -1,6 +1,6 @@
 """fmodel: functional modeling primitives (Decider, View, Saga)."""
 
-from .application import (
+from fmodel.application import (
     EventSourcingAggregate,
     EventSourcingOrchestratingAggregate,
     MaterializedView,
@@ -8,7 +8,7 @@ from .application import (
     StateStoredAggregate,
     StateStoredOrchestratingAggregate,
 )
-from .domain import Decider, Saga, View
+from fmodel.domain import Decider, Saga, View
 
 __all__ = [
     "Decider",
