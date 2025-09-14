@@ -1,3 +1,21 @@
+"""Module with a Decider data type.
+
+`Decider` is pure and parametric: its behavior does not depend on the concrete
+types (`Command` may be `int` or a domain-specific type; behavior is unchanged). It
+exists to make variance explicit (contravariance in inputs, covariance in
+outputs) so mapping/combination helpers can be defined precisely.
+
+The public `Decider<Command, State, Event>` is the practical form derived from
+`Decider`.
+where `State := StateInput := StateOutput` and `Event := EventInput := EventOutput`.
+
+This Python port exposes the practical `Decider[Command, State, Event]` API and
+preserves the same intent: a pure component that
+- decides: `(command, state) -> list[event]`, and
+- evolves: `(state, event) -> state`,
+with an optional `initial_state` as the starting point.
+"""
+
 from __future__ import annotations
 
 from dataclasses import dataclass

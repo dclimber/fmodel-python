@@ -1,3 +1,5 @@
+"""Type definitions for intenal use."""
+
 from typing import TypeVar
 
 Command = TypeVar("Command")

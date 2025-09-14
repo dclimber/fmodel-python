@@ -1,3 +1,5 @@
+"""Module with State Stored Aggregate."""
+
 from __future__ import annotations
 
 from dataclasses import dataclass

@@ -1,3 +1,5 @@
+"""Module with Materialize View class."""
+
 from __future__ import annotations
 
 from dataclasses import dataclass

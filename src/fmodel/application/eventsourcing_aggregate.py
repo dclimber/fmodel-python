@@ -1,3 +1,5 @@
+"""Module with Event Sourcing Aggregate."""
+
 from __future__ import annotations
 
 from dataclasses import dataclass

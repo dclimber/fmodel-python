@@ -1,3 +1,5 @@
+"""Module with internal type definitions."""
+
 from typing import TypeVar
 
 Version = TypeVar("Version")
